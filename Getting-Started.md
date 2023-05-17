@@ -20,3 +20,7 @@ It would allow us to access and use all the present and future features of the P
 
 Now that we have greeted the Guest Star, let's go:
 # Explore
+Let's explore what this party has in store for us:
+![Pixel-explore](https://github.com/MarmaJFoundation/pixelparty-wiki/assets/93423666/49fb8213-9cdd-4173-a153-95fcfc8d635f)
+A beautiful assortment of features for us to try out and have some fun.
+
