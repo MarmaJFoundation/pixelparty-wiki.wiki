@@ -24,3 +24,22 @@ Let's explore what this party has in store for us:
 ![Pixel-explore](https://github.com/MarmaJFoundation/pixelparty-wiki/assets/93423666/49fb8213-9cdd-4173-a153-95fcfc8d635f)
 A beautiful assortment of features for us to try out and have some fun.
 
+# Buy a Frame
+The party is finally going. Let's get a frame so we can make art!
+![Buying-frame](https://github.com/MarmaJFoundation/pixelparty-wiki/assets/93423666/7b123337-8006-46b2-bf6e-bdd24cea727c)
+To buy a frame one simply has to follow these steps:
+- Hover over a frame
+- Select buy
+- Confirm you wish to purchase
+- Finally confirm with your wallet of choice.
+
+Above is an example of steps 2 and 3.
+
+# Edit a Frame
+Now we have our Frame, it is time to make something special, something uniquely yours.
+![modalGroup](https://github.com/MarmaJFoundation/pixelparty-wiki/assets/93423666/3377a93d-822a-4066-b510-bad0e4a880a9)
+You can see this in action [here](https://github.com/MarmaJFoundation/pixelparty-wiki/assets/93423666/3f96da15-2d28-42c8-8cde-66739e5e4982)
+
+
+# Conclusion
+#TODO
