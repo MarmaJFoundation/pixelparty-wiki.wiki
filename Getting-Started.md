@@ -28,10 +28,10 @@ A beautiful assortment of features for us to try out and have some fun.
 The party is finally going. Let's get a frame so we can make art!
 ![Buying-frame](https://github.com/MarmaJFoundation/pixelparty-wiki/assets/93423666/7b123337-8006-46b2-bf6e-bdd24cea727c)
 To buy a frame one simply has to follow these steps:
-- Hover over a frame
-- Select buy
-- Confirm you wish to purchase
-- Finally confirm with your wallet of choice.
+- [ ] Hover over a frame
+- [ ] Select buy
+- [ ] Confirm you wish to purchase
+- [ ] Finally confirm with your wallet of choice.
 
 Above is an example of steps 2 and 3.
 
