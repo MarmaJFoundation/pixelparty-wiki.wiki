@@ -42,4 +42,4 @@ You can see this in action [here](https://github.com/MarmaJFoundation/pixelparty
 
 
 # Conclusion
-#TODO
+Hopefully it was a wonderful experience reading through these docs and that you feel equipped to start making art.
