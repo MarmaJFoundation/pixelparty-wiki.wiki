@@ -2,10 +2,10 @@
 
 ![PixelParty-background(2)](https://github.com/Dark-St-r/pixelparty-wiki/assets/93423666/d56223f0-749f-4ddb-b6b9-d1c9a393b554)
 
-PixelParty is an NFT Frame showcase built on the NEAR Protocol with a total supply of 600 tokens.
+PixelParty, a groundbreaking and innovative NFT Frame showcase meticulously constructed on the NEAR Protocol, embodies the fusion of cutting-edge technology and artistic brilliance, boasting a truly remarkable total supply of 600 tokens that serve as a testament to its exceptional rarity and exclusivity.
 
 ![modalGroup](https://github.com/Dark-St-r/pixelparty-wiki/assets/93423666/3538bfcb-082f-41bb-8a12-8670735f6b12)
-Each token you own, allows you to draw on a 20x20px frame.
+Each token you possess grants you the privilege of unleashing your creative prowess on a well designed canvas, carefully measured at 20x20px, affording you the space to weave your artistic vision, imprinting a mesmerizing tapestry of boundless imagination and boundless possibilities.
 
 ![multiFrame](https://github.com/Dark-St-r/pixelparty-wiki/assets/93423666/34abe80a-a9c5-4ade-8b52-5cd359c7d723)
-If you need a larger canvas you could buy several connected frames to draw a larger frame.
+Should the bounds of a singular 20x20px frame fail to contain your grand vision, fear not, for a world of expansive artistic possibilities beckons. By acquiring multiple interconnected frames, seamlessly merging together in harmonious unity, you transcend the limitations of a confined canvas, creating a vast expanse where your creativity knows no bounds. With each additional frame, your artistic dominion expands, allowing you to fashion a larger, more captivating frame that embodies the magnitude of your imagination, enabling your artistic dreams to unfurl on an awe-inspiring scale that leaves onlookers spellbound in wonderment.
