@@ -1,3 +1,4 @@
+> Before we get started: If you would like to see a video tutorial see [here](https://www.mintbase.xyz/contract/mjr.mintbase1.near/token/0)!
 # What is Pixelparty?
 
 ![PixelParty-background(2)](https://github.com/Dark-St-r/pixelparty-wiki/assets/93423666/d56223f0-749f-4ddb-b6b9-d1c9a393b554)
